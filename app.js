@@ -66,7 +66,7 @@ document.querySelectorAll(".theme-toggle button").forEach(btn =>
 const PROMPTS = [
   // unconscious behavior
   { layer: "unconscious", layer_zh: "无意识行为",
-    en: "What did you do today that you can't remember <em>deciding</em> to do?", zh: "今天有哪些事，是你"做了"但不记得"决定"过的？" },
+    en: "What did you do today that you can't remember <em>deciding</em> to do?", zh: "今天有哪些事，是你“做了”但不记得“决定”过的？" },
   { layer: "unconscious", layer_zh: "无意识行为",
     en: "What's the first thing you reach for when you're uncomfortable?", zh: "当你感到不舒服时，第一件想抓的东西是什么？" },
   { layer: "unconscious", layer_zh: "无意识行为",
@@ -78,7 +78,7 @@ const PROMPTS = [
   { layer: "unconscious", layer_zh: "无意识行为",
     en: "What's a sentence you've said this week that wasn't really yours?", zh: "你这周说过的哪一句话，其实并不是你自己的？" },
   { layer: "unconscious", layer_zh: "无意识行为",
-    en: "When you say 'I'm fine', what do you actually mean?", zh: "你说"我没事"的时候，真正的意思是什么？" },
+    en: "When you say 'I'm fine', what do you actually mean?", zh: "你说“我没事”的时候，真正的意思是什么？" },
   { layer: "unconscious", layer_zh: "无意识行为",
     en: "What habit do you defend that you secretly know costs you?", zh: "有哪个习惯你嘴上为它辩护，心里知道它在消耗你？" },
   { layer: "unconscious", layer_zh: "无意识行为",
@@ -110,21 +110,21 @@ const PROMPTS = [
 
   // self-deception
   { layer: "deception", layer_zh: "自我欺骗",
-    en: "What's something you say is 'temporary' that has been true for years?", zh: "有什么你称之为"暂时"的事，已经持续了好几年？" },
+    en: "What's something you say is 'temporary' that has been true for years?", zh: "有什么你称之为“暂时”的事，已经持续了好几年？" },
   { layer: "deception", layer_zh: "自我欺骗",
     en: "What truth about your life would your closest friend say first if asked?", zh: "如果你最亲近的朋友被问起，他/她会最先说出关于你生活的哪一条真话？" },
   { layer: "deception", layer_zh: "自我欺骗",
-    en: "What are you 'too busy' for that you're actually avoiding?", zh: "你嘴上"太忙顾不上"的事，其实你是在<em>回避</em>它吗？" },
+    en: "What are you 'too busy' for that you're actually avoiding?", zh: "你嘴上“太忙顾不上”的事，其实你是在<em>回避</em>它吗？" },
   { layer: "deception", layer_zh: "自我欺骗",
     en: "What decision have you already made but haven't admitted to yourself?", zh: "有什么决定你其实已经做了，但还没向自己承认？" },
   { layer: "deception", layer_zh: "自我欺骗",
-    en: "What part of your story do you tell so it sounds better than it was?", zh: "你的故事里哪一段，你讲得比"它实际是的样子"更好听？" },
+    en: "What part of your story do you tell so it sounds better than it was?", zh: "你的故事里哪一段，你讲得比“它实际是的样子”更好听？" },
   { layer: "deception", layer_zh: "自我欺骗",
     en: "What mistake are you defending instead of repairing?", zh: "你正在为哪个错误辩护，而不是修复它？" },
   { layer: "deception", layer_zh: "自我欺骗",
     en: "Who are you <em>pretending</em> not to be?", zh: "你在<em>假装</em>不是谁？" },
   { layer: "deception", layer_zh: "自我欺骗",
-    en: "What would you do if you weren't trying to look a certain way?", zh: "如果你不再试图看起来"是某个样子"，你会做什么？" },
+    en: "What would you do if you weren't trying to look a certain way?", zh: "如果你不再试图看起来“是某个样子”，你会做什么？" },
   { layer: "deception", layer_zh: "自我欺骗",
     en: "What flattery do you accept that you know isn't true?", zh: "你接受了哪些其实你知道不是真的的赞美？" },
   { layer: "deception", layer_zh: "自我欺骗",
@@ -132,15 +132,15 @@ const PROMPTS = [
 
   // external manipulation
   { layer: "manip", layer_zh: "外部操控",
-    en: "Whose voice were you hearing when you decided this was important?", zh: "当你决定"这件事重要"时，你听到的是谁的声音？" },
+    en: "Whose voice were you hearing when you decided this was important?", zh: "当你决定“这件事重要”时，你听到的是谁的声音？" },
   { layer: "manip", layer_zh: "外部操控",
     en: "Which app spends the most of you, and what does it give back?", zh: "哪个应用消耗你最多 —— 它给你回报了什么？" },
   { layer: "manip", layer_zh: "外部操控",
-    en: "What 'should' in your head was installed by someone who isn't in your life anymore?", zh: "你头脑里的哪条"应该"，是由现在已不在你生活里的人安装的？" },
+    en: "What 'should' in your head was installed by someone who isn't in your life anymore?", zh: "你头脑里的哪条“应该”，是由现在已不在你生活里的人安装的？" },
   { layer: "manip", layer_zh: "外部操控",
     en: "What standard are you holding yourself to that you'd reject if a friend told you they followed it?", zh: "你给自己的哪条标准，如果朋友告诉你他们在遵守，你会立刻反对？" },
   { layer: "manip", layer_zh: "外部操控",
-    en: "What 'success' definition were you handed and never questioned?", zh: "什么样的"成功"定义是被递给你的，而你从未质疑过？" },
+    en: "What 'success' definition were you handed and never questioned?", zh: "什么样的“成功”定义是被递给你的，而你从未质疑过？" },
   { layer: "manip", layer_zh: "外部操控",
     en: "What recurring purchase doesn't survive a 24-hour pause?", zh: "你哪一类反复购买的东西，过 24 小时就不再想要了？" },
   { layer: "manip", layer_zh: "外部操控",
@@ -190,9 +190,9 @@ const GUIDE = {
         "<strong>Don't try to solve all of them this week.</strong> Pick one rope. Pull it gently. Come back next week."
       ],
       zh: [
-        "<strong>第一步不是"修复"，</strong>是<em>看见</em>。先把完整的一周诚实地写下来。不是你"希望"的那一周 —— 是它真实的样子。",
+        "<strong>第一步不是“修复”，</strong>是<em>看见</em>。先把完整的一周诚实地写下来。不是你“希望”的那一周 —— 是它真实的样子。",
         "<div class='ask'>时间去哪了？钱去哪了？注意力去哪了？能量在哪里回来过？</div>",
-        "<strong>像陌生人那样读它。</strong>模式会浮现 —— 那些你一直拒绝看的。模式就是"从哪里开始"的答案 —— 它给你看那一根绳子：你拉它，其他结也会松。",
+        "<strong>像陌生人那样读它。</strong>模式会浮现 —— 那些你一直拒绝看的。模式就是“从哪里开始”的答案 —— 它给你看那一根绳子：你拉它，其他结也会松。",
         "<strong>这一周不要试着解开所有结。</strong>挑一根绳子，轻轻拉。下周再来。"
       ]
     }
@@ -207,15 +207,15 @@ const GUIDE = {
         "<strong>You will fail this many times.</strong> That's fine. Each pause that <em>does</em> happen rewires the path. After enough repetitions, the pause arrives without you summoning it."
       ],
       zh: [
-        "<strong>冲动不是道德失败。</strong>它是神经系统在"慢速回路"投票前抢先发出的快速判决。解药不是羞耻 —— 是设计。",
+        "<strong>冲动不是道德失败。</strong>它是神经系统在“慢速回路”投票前抢先发出的快速判决。解药不是羞耻 —— 是设计。",
         "<div class='ask'>在冲动来临之前的那一刻，身体已经在替你决定了 —— 那一刻是什么？</div>",
-        "<strong>给那一刻建一个 60 秒的暂停。</strong>不是规则，是仪式：站起来、长呼气、走到隔壁房间。身体降温，慢速回路赶上，动作就从"反射"变成"选择"。",
+        "<strong>给那一刻建一个 60 秒的暂停。</strong>不是规则，是仪式：站起来、长呼气、走到隔壁房间。身体降温，慢速回路赶上，动作就从“反射”变成“选择”。",
         "<strong>你会失败很多次。</strong>这很正常。每一次<em>真的</em>发生的暂停，都在重新布线那条路径。次数足够后，暂停会自己到来 —— 你不需要召唤它。"
       ]
     }
   },
   passive: {
-    q: { en: "I feel like life is happening to me.", zh: "我感觉生活是"发生在我身上"的。" },
+    q: { en: "I feel like life is happening to me.", zh: "我感觉生活是“发生在我身上”的。" },
     a: {
       en: [
         "<strong>Passivity is sometimes a survival strategy that outlived its job.</strong> Somewhere earlier, agency cost you. The system learned: don't decide, don't choose, don't visibly want — and you'll be safer.",
@@ -224,9 +224,9 @@ const GUIDE = {
         "<strong>Bigger choices come back later.</strong> They have to be downstream of the small ones, or the system won't believe you."
       ],
       zh: [
-        "<strong>被动有时是一种"超出有效期"的生存策略。</strong>更早的某个时刻，"主动"曾经让你付出代价。系统学到了：不决定、不选择、不<em>显著地</em>想要 —— 这样会更安全。",
-        "<div class='ask'>更早一些，是不是有过这样的时刻 —— 你公开地"想要"什么，结果被惩罚或被羞辱？</div>",
-        "<strong>修复是一连串"小幅度的、反复的"自主行为。</strong>不是"设计我的人生"。是：今天的早餐我有意识地选择；选哪首歌；坐哪把椅子。小、频繁、刻意。神经系统要重新学到"想要"是被允许的。",
+        "<strong>被动有时是一种“超出有效期”的生存策略。</strong>更早的某个时刻，“主动”曾经让你付出代价。系统学到了：不决定、不选择、不<em>显著地</em>想要 —— 这样会更安全。",
+        "<div class='ask'>更早一些，是不是有过这样的时刻 —— 你公开地“想要”什么，结果被惩罚或被羞辱？</div>",
+        "<strong>修复是一连串“小幅度的、反复的”自主行为。</strong>不是“设计我的人生”。是：今天的早餐我有意识地选择；选哪首歌；坐哪把椅子。小、频繁、刻意。神经系统要重新学到“想要”是被允许的。",
         "<strong>更大的选择稍后再回来。</strong>它们必须在小选择的下游 —— 否则系统不会信你。"
       ]
     }
@@ -241,10 +241,10 @@ const GUIDE = {
         "<strong>The first ten attempts feel awful.</strong> That's not failure — that's the muscle reactivating. The discomfort is the data telling you the work is happening."
       ],
       zh: [
-        "<strong>碎片化的注意力不是道德问题，是被训练出来的。</strong>大脑过去几年里，每 30 秒切换都会得到奖励。这事不会在一个周末里"卸载"。",
+        "<strong>碎片化的注意力不是道德问题，是被训练出来的。</strong>大脑过去几年里，每 30 秒切换都会得到奖励。这事不会在一个周末里“卸载”。",
         "<div class='ask'>你一天里有多少高峰值的输入？又有多少低峰值、高深度的？</div>",
         "<strong>修复有两半。</strong>一半：<em>减</em> —— 更少通知、更少信息流、一天的某些时段把手机放到另一个房间。另一半：<em>加</em> —— 25 → 45 → 90 分钟的单任务时段。一开始质量很差；后来没那么差；最后变成真的。",
-        "<strong>前十次会很难受。</strong>那不是失败 —— 是肌肉在重新启动。那份不适，就是"事情正在发生"的信号。"
+        "<strong>前十次会很难受。</strong>那不是失败 —— 是肌肉在重新启动。那份不适，就是“事情正在发生”的信号。"
       ]
     }
   },
@@ -258,7 +258,7 @@ const GUIDE = {
         "<strong>If none of the three apply, the question is real.</strong> In that case the answer almost always lives in <em>doing something for someone specific</em>, in person, this week. Meaning is not an idea you find by thinking. It's a byproduct of contact."
       ],
       zh: [
-        "<strong>这一题要小心。</strong>"什么都没意义"至少有三种不同的根，需要不同的回应。",
+        "<strong>这一题要小心。</strong>“什么都没意义”至少有三种不同的根，需要不同的回应。",
         "<div class='ask'>过去一个月你的睡眠是不是低于 6.5 小时？你是不是处于孤立中？有什么你在乎过的事悄悄结束了，但没有被哀悼？</div>",
         "<strong>如果是睡眠、孤立或未被哀悼的失去 —— 意义就在它们的下游。</strong>哲学修不好一个疲惫、孤独或哀伤的系统。先处理那些，意义会自动回来一部分。",
         "<strong>如果三个都不是，这个问题就是真问题了。</strong>那么答案<em>几乎总是</em>住在这里：本周内，<em>当面</em>，为一个具体的人做一件具体的事。意义不是靠想找到的概念 —— 是接触的副产物。"
